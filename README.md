@@ -47,6 +47,8 @@ wear crochet hats and sweaters that match real-world crochet projects.
   * <a href="https://arxiv.org/abs/2511.09483v1">CrochetBench: Can Vision-Language Models Move from Describing to Doing in Crochet Domain?</a>, Peiyu Li, Xiaobao Huang, Nitesh V. Chawla (University of Notre Dame)
   * <a href="https://web.archive.org/web/20250703222944/https://diglib.eg.org/server/api/core/bitstreams/4d4b9306-b5a6-44ee-a4da-1199ccf5aaf6/content">Modeling crochet patterns with a force-directed graph layout</a>, Émile Greer and David Mould (Carleton University, Canada)
   * <a href="https://web.archive.org/web/20250916142841/https://theses.liacs.nl/pdf/2024-2025-SmeyersCCatherine.pdf">Analysis and Visualization of AI-generated Amigurumi Crochet Patterns</a>, Catherine Smeyers (Leiden Institute of Advanced Computer Science)
+  * <a href="https://arxiv.org/abs/2611.10740">Evaluating Physically Grounded Procedural Reasoning in VLMs through Real-World Execution: Crochet as a Testbed</a>,  Maximiliano Wardle (University of York, York, UK)
+
 
 ## LICENSE AND COPYRIGHT
 
