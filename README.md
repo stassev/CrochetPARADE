@@ -62,4 +62,4 @@ CrochetPARADE uses the following libraries: <a href="https://svgjs.dev/">SVG.js<
     <a href="https://threejs.org/">three.js</a>.
 
 
-Warning: The Instagram account called Crochetparade pretends to represent this software. It is a fake. CrochetPARADE does not have social media presence (unless you count Ravelry).
+Warning: The Instagram account called Crochetparade pretends to represent this software (as of Dec 22, 2026). It is a fake. CrochetPARADE does not have social media presence (unless you count Ravelry).
